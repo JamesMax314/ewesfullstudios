@@ -1,0 +1,20 @@
+---
+interface ImageModule {
+  default: string;
+}
+
+const images = import.meta.glob<ImageModule>("/src/assets/hobbiesPhotos/**/*.{png,jpg,JPG,PNG,jpeg,webp,gif}", {
+  eager: true,
+});
+
+const imageList = Object.entries(images).map(([path, module]) => ({
+  src: module.default,
+  name: path.split("/").pop(),
+}));
+---
+
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 gap-4">
+  {imageList.map(({ src, name }) => (
+    <img src={src.src} alt={name} class="rounded-lg object-cover w-full aspect-[4/3]" loading="lazy" />
+  ))}
+</div>

@@ -1,0 +1,109 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+
+const meta = {
+	description: "Learn more about James Maxwell, his background, skills, and qualifications.",
+	title: "Skills and Qualifications",
+};
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-12">Skills and Qualifications</h1>
+	<p>
+	Below is a summary of my skills and qualifications. Full details can be found in my
+	<a
+		href="/files/JamesMaxwell_Resume.pdf"
+		download
+		class="inline-flex items-center underline hover:opacity-80 transition"
+	>
+		résumé
+		<!-- File/document icon -->
+		<svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+		<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10v10H7V7z" />
+		<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7l5-5 5 5" />
+		</svg>
+	</a>
+	</p>
+
+	<section class="mt-16">
+	<h1 class="title mb-6 text-xl">Academic Qualifications</h1>
+
+	<a
+    href={"https://etheses.dur.ac.uk/16147/"}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="group flex flex-col sm:flex-row sm:items-center gap-4 transition-all duration-300 hover:shadow-md"
+	>
+	<div class="flex flex-col space-y-6">
+		<div class="flex flex-col pl-4">
+			<span class="text-sm text-gray-500">(2021-2025)</span>
+			<h3 class="font-semibold text-lg text-gray-900 transition-all duration-300 group-hover:underline">
+			PhD in Astroparticle Physics, Durham University
+			</h3>
+			<span class="italic text-sb">
+			Thesis Title: Numerical Endeavours in Astronomical and Particle Phenomenology
+			</span>
+			<span class="italic text-sb">Supervisor: Francesca Chadha-Day</span>
+		</div>
+	</a>
+
+		<div class="flex flex-col pl-4">
+			<span class="text-sm text-gray-500">(2017-2021)</span>
+			<h3 class="font-semibold text-lg text-gray-900">
+			MPhys (First Class), Durham University
+			</h3>
+			<span class="italic text-sb">Course: Theoretical Physics</span>
+		</div>
+
+		<div class="flex flex-col pl-4">
+			<span class="text-sm text-gray-500">(2017)</span>
+			<h3 class="font-semibold text-lg text-gray-900">
+			A-Levels, Queen Elizabeth School (Kirkby Lonsdale)
+			</h3>
+			<span class="italic text-sb">Physics (A*), Maths (A*) and Further Maths (A*) and EPQ (A*)</span>
+		</div>
+	</div>
+	</section>
+
+	<section class="mt-16">
+	<h1 class="title mb-6 text-xl">Awards</h1>
+
+	<ul class="list-disc list-inside space-y-2 pl-4">
+		<li>J.A. Chalmers Prize for the strongest research project for Final Honours – <span class="italic">Durham University 2021</span></li>
+		<li>Durham University Outstanding Achievement Level 3 – <span class="italic">University of Durham 2020</span></li>
+		<li>Durham University Outstanding Achievement Level 2 – <span class="italic">University of Durham 2019</span></li>
+		<li>Durhack (Hackathon) Finalist – <span class="italic">University of Durham Nov 2019</span></li>
+		<li>Highest A-Level Achievement – <span class="italic">Queen Elizabeth School 2017</span></li>
+		<li>Ogden Trust School Physicist of the Year – <span class="italic">The Ogden Trust 2016</span></li>
+		<li>Arkwright Engineering Scholarship 2015 – <span class="italic">2017</span></li>
+	</ul>
+	</section>
+
+		<section class="mt-16">
+	<h1 class="title mb-6 text-xl">Technologies and Experience</h1>
+
+	<ul class="list-disc list-inside space-y-2 pl-4">
+		<li><span class="font-bold">Programming Languages 4+ years:</span> C/C++, Python, Mathematica.</li>
+		<li><span class="font-bold">Additional Programming Languages:</span> Java, JavaScript, C#, Dart.</li>
+		<li><span class="font-bold">Embedded Systems Programming:</span> Experience programming microcontrollers and designing PCBs for their deployment.</li>
+		<li><span class="font-bold">Data analysis:</span> Use of NumPy and Matplotlib for data science applications.</li>
+		<li><span class="font-bold">Machine Learning:</span> Use of Tensorflow with the Keras API to build and train neural networks including production of training data for this purpose.</li>
+		<li><span class="font-bold">GPU APIs:</span> CUDA, OpenGL, Vulkan.</li>
+		<li><span class="font-bold">High Performance Computing (HPC):</span> Three years of experience developing codes for distributed memory architectures including working with the GRChombo collaboration.</li>
+		<li><span class="font-bold">Web/App APIs:</span> Flutter, Android, Tauri, React.</li>
+	</ul>
+
+
+	<div class="flex flex-wrap gap-4 mt-8 pl-4">
+		<img src="/images/logos/cpp_logo.png" alt="C++" class="w-16 h-16 object-contain" />
+		<img src="/images/logos/c.png" alt="C++" class="w-16 h-16 object-contain" />
+		<img src="/images/logos/python.png" alt="python" class="w-16 h-16 object-contain" />
+		<img src="/images/logos/mathematica.png" alt="Mathematica" class="w-16 h-16 object-contain" />
+		<img src="/images/logos/nvidia.png" alt="CUDA" class="w-16 h-16 object-contain" />
+		<img src="/images/logos/vulkan.png" alt="Vulkan" class="w-16 h-16 object-contain" />
+		<img src="/images/logos/js.png" alt="js" class="w-16 h-16 object-contain" />
+		<img src="/images/logos/java.png" alt="java" class="w-16 h-16 object-contain" />
+	</div>
+	</section>
+
+</PageLayout>

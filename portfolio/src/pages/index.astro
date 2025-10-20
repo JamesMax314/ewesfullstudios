@@ -1,0 +1,63 @@
+---
+import { getCollection } from "astro:content";
+import SocialList from "@/components/SocialList.astro";
+import { getAllPublications } from "@/data/imagePost";
+import PageLayout from "@/layouts/Base.astro";
+import ImageListPreview from "@/components/imageList/ImageListPreview.astro";
+import ImageGridPreview from "@/components/imageList/ImageGridPreview.astro";
+import Gallery from "@/components/gallery/Gallery.astro";
+
+
+// Academic Publications
+const allPublications = await getAllPublications();
+const sideProjects = await getCollection("sideProjects");
+---
+
+<PageLayout meta={{ title: "Home" }}>
+	<section>
+		<h1 class="title mb-12">About Me</h1>
+		<p class="mb-4">
+			Hello, I'm James! I have reciently completed a PhD in computational astroparticle physics at Durham University.
+			I am passionate about high performance software developement, data analysis, and scientific research. During my PhD I worked
+			on a veritey of projects including the developement of simulation software to study the propagation of Axion Like Particles
+			through intergalactic and terrestrial magnetic fields as well as the evolution of particle fields in the non-trivial geometric
+			environment around black holes. Returning from the astrophysical realm, I am currently developing a GPU accelerated 
+			rational interpolation library in C++ and CUDA to aid the computation of precision matrix elements relevent to the Large Hadron Collider.
+		</p>
+		<SocialList />
+	</section>
+
+	<section class="mt-16">
+		<h2 class="title mb-6 text-xl"><a href="/posts/">Academic Publications</a></h2>
+		<ul class="space-y-4" role="list">
+			{
+				allPublications.map((p) => (
+					<li class="grid gap-1 sm:grid-cols-[auto_1fr]">
+						<ImageListPreview post={p.data} />
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<section class="mt-16">
+		<h2 class="title mb-6 text-xl"><a href="/posts/">Additional Projects</a></h2>
+		<ul class="flex overflow-x-auto pb-2 gap-8" role="list">
+		{sideProjects.map((p) => (
+			<li class="flex-shrink-0 w-40"> <!-- fixed width so items stay in a row -->
+			<ImageGridPreview post={p.data} />
+			</li>
+		))}
+		</ul>
+	</section>
+
+	<section class="mt-16">
+		<h2 class="title mb-6 text-xl"><a href="/posts/">Hobbies</a></h2>
+		<p class="mb-4">
+			When I'm not coding or researching, I love to explore the mountains. I enjoy paragliding, climbing, skiing and hiking.
+			 Below are some photos from recient adventures in the French alps, the Dolomites and Macedonia.
+		</p>
+		<Gallery />
+	</section>
+
+</PageLayout>
