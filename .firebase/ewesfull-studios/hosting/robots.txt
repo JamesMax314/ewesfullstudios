@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ewesfullstudios.com/sitemap-index.xml
