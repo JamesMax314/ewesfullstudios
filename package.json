@@ -27,7 +27,7 @@
 		"astro-webmanifest": "^1.0.0",
 		"cssnano": "^7.1.1",
 		"firebase": "^12.4.0",
-		"firebase-tools": "^14.20.0",
+		"firebase-tools": "^14.26.0",
 		"hastscript": "^9.0.0",
 		"mdast-util-directive": "^3.0.0",
 		"mdast-util-to-markdown": "^2.1.2",
